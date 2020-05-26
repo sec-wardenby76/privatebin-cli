@@ -1,4 +1,4 @@
 #!/usr/bin/env node
 "use strict";
-require('../src/index');
+require('../index');
 //# sourceMappingURL=privatebin.js.map
